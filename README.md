@@ -21,7 +21,7 @@ How common are third-party cookies, trackers, key loggers, etc. on government we
 ## 🔗 Adjacent Repositories
 
 - [themains/private_blacklight](https://github.com/themains/private_blacklight) — Privacy Online and Digital Divide on Online Privacy
-- [themains/pwned_pols](https://github.com/themains/pwned_pols) — A third of the politicians have had their data breached at least once. More alarmingly, over one in five have had their sensitive data, such as bank account numbers, biometric data, browsing history, chat logs, credit card CVV, etc., breached.
-- [themains/pwned](https://github.com/themains/pwned) — How Often Are Americans' Accounts Breached?
-- [themains/reg_breach](https://github.com/themains/reg_breach) — Have I Been Pwned? Yes. Evidence from HIBP and Emails From Voter Registration Files.
+- [themains/gov_speed](https://github.com/themains/gov_speed) — Speed Test Government Websites
+- [themains/pwned_voters](https://github.com/themains/pwned_voters) — Have I Been Pwned? Yes. Evidence from HIBP and Emails From Voter Registration Files.
 - [themains/gov_security](https://github.com/themains/gov_security) — We run gov domains using spiderfoot to estimate the security of the government websites.
+- [themains/pwned_survey](https://github.com/themains/pwned_survey) — How Often Are Americans' Accounts Breached?
