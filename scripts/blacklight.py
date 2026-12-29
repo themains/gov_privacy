@@ -27,7 +27,7 @@ LABELS = dict(CARDS.values())
 
 
 def scan_key(urls):
-    """Mirror the spider's lowercasing and allow its HTTPS-to-HTTP retry."""
+    """Match bare domains to either scheme and follow the spider's case handling."""
     return (
         urls.str.strip()
         .str.lower()

@@ -1,6 +1,8 @@
 ## Privacy on Government Websites
 
-How common are third-party cookies, trackers, key loggers, etc. on government websites? By pairing data from gov directory with Blacklight by The Markup and WhoTracksMe, we answer that question.
+How often does The Markup's Blacklight detect third-party cookies, ad trackers
+and keylogging on government pages? We summarize scans from January and
+February 2025 for four lists of addresses.
 
 
 ### What the Blacklight scans cover
@@ -9,7 +11,7 @@ Each percentage uses one observation per successful scan linked to a listing.
 Common Crawl can include several pages on the same host. A page with no usable
 scan contributes to neither the numerator nor the denominator.
 
-| Source | Distinct listed addresses | Archived files | Successful scans linked | At least one ad tracker |
+| Source | Distinct listing keys | Archived files | Successful scans linked | At least one ad tracker |
 | --- | ---: | ---: | ---: | ---: |
 | US government | 12,047 | 7,790 | 7,790 | 5,587 (71.7%) |
 | Indian government | 3,962 | 2,617 | 2,475 | 705 (28.5%) |
@@ -34,11 +36,16 @@ uses the same code. Run `python -m unittest discover -s tests` to check the join
 and measures.
 
 The join uses the requested URL (`uri_ins`) before redirects. Filenames lose
-the distinction between slashes and underscores. We follow the collector by
-lowercasing the entire address and removing trailing slashes, and ignore HTTP
-versus HTTPS because it retries over HTTP. This identifies the request the
-collector made. Some servers treat case or a trailing slash as significant,
-so the page reached can differ from the URL as originally listed. Repeated
+the distinction between slashes and underscores. Like the spider, we
+lowercase addresses and remove trailing slashes. We also ignore HTTP versus
+HTTPS so that either scheme can match a bare domain in the US list.
+The spider can retry its availability check over HTTP, but still sends the
+original address to Blacklight.
+
+A matching key can represent several listings. For example, 15 successful
+Common Crawl scans each match more than one spelling of an address.
+Some servers treat the scheme, case or trailing slash as significant, so
+the scan may describe a different page from the one listed. Repeated
 listings count once and supply the first listing's metadata. We check for
 conflicting countries and require a distinct listed address for every
 successful scan.
@@ -53,7 +60,6 @@ successful scan.
 
 * [Combine Gov. Directory](scripts/combine_govdirectory.ipynb)
 * [Scrape Blacklight Data Using Scrapy](scripts/privacy_scraper)
-* [Scrape Whotracksme Data](scripts/get_whotracksme_privacy_data.py)
 * [Combine And Analyze](scripts/combine_analyze.ipynb)
 
 ## 🔗 Adjacent Repositories
