@@ -20,8 +20,8 @@ How common are third-party cookies, trackers, key loggers, etc. on government we
 
 ## 🔗 Adjacent Repositories
 
-- [themains/private_blacklight](https://github.com/themains/private_blacklight) — Privacy Online and Digital Divide on Online Privacy
 - [themains/gov_speed](https://github.com/themains/gov_speed) — Speed Test Government Websites
-- [themains/pwned_voters](https://github.com/themains/pwned_voters) — Have I Been Pwned? Yes. Evidence from HIBP and Emails From Voter Registration Files.
+- [themains/private_blacklight](https://github.com/themains/private_blacklight) — Privacy Online and Digital Divide on Online Privacy
 - [themains/gov_security](https://github.com/themains/gov_security) — We run gov domains using spiderfoot to estimate the security of the government websites.
-- [themains/pwned_survey](https://github.com/themains/pwned_survey) — How Often Are Americans' Accounts Breached?
+- [themains/pwned_voters](https://github.com/themains/pwned_voters) — Have I Been Pwned? Yes. Evidence from HIBP and Emails From Voter Registration Files.
+- [themains/pwned_survey](https://github.com/themains/pwned_survey) — Replication materials for "Pwned: The Risk of Exposure From Data Breaches" (Proceedings of the 10th ACM Conference on Web Science, 2019)
